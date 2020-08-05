@@ -79,7 +79,7 @@
         
         UIAlertView *av = [UIAlertView new];
         
-        [av initWithTitle:@"ALERT TITLE" message:@"Message" delegate:self cancelButtonTitle:nil otherButtonTitles:@[@"Continue"]];
+        [av initWithTitle:@"ALERT TITLE" message:@"Message" delegate:self cancelButtonTitle:nil otherButtonTitles:@[@"Continue"], nil];
 
         // Schedule the notification
         [[UIApplication sharedApplication] scheduleLocalNotification:notification];

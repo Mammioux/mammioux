@@ -7,11 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0BD9D79924DB632600BDC6DB /* NumericCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 0BD9D79824DB632500BDC6DB /* NumericCell.m */; };
+		0BDB67E024D715C90048C8D8 /* Mammioux WatchKit Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = DFE6667D1AF95B6D001377DD /* Mammioux WatchKit Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		0BDB67E324D715C90048C8D8 /* Mammioux WatchKit App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = DFE6668F1AF95B6E001377DD /* Mammioux WatchKit App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		0BDB67E724DA03B90048C8D8 /* Image.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0BDB67E624DA03B90048C8D8 /* Image.xcassets */; };
 		0BE01D241AF9C829004A078C /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 863C19D617A31C78005A6E84 /* Icon.png */; };
 		0BE01D251AF9C82B004A078C /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 863C19D617A31C78005A6E84 /* Icon.png */; };
 		0BE01D261AF9C82B004A078C /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 863C19D617A31C78005A6E84 /* Icon.png */; };
-		0BE01D271AF9CB04004A078C /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DFE666991AF95B6E001377DD /* Images.xcassets */; };
-		0BE01D281AF9CB08004A078C /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DFE666991AF95B6E001377DD /* Images.xcassets */; };
+		0BE01D271AF9CB04004A078C /* WatchAppImages.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DFE666991AF95B6E001377DD /* WatchAppImages.xcassets */; };
+		0BE01D281AF9CB08004A078C /* WatchAppImages.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DFE666991AF95B6E001377DD /* WatchAppImages.xcassets */; };
 		863C18B017A2F725005A6E84 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 863C18AF17A2F725005A6E84 /* UIKit.framework */; };
 		863C18B217A2F725005A6E84 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 863C18B117A2F725005A6E84 /* Foundation.framework */; };
 		863C18B417A2F725005A6E84 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 863C18B317A2F725005A6E84 /* CoreGraphics.framework */; };
@@ -35,18 +39,15 @@
 		863C192C17A2F849005A6E84 /* history.png in Resources */ = {isa = PBXBuildFile; fileRef = 863C191617A2F849005A6E84 /* history.png */; };
 		863C193617A2F849005A6E84 /* iPhone_settings_icon_by_triumvirateebp.png in Resources */ = {isa = PBXBuildFile; fileRef = 863C191B17A2F849005A6E84 /* iPhone_settings_icon_by_triumvirateebp.png */; };
 		863C193A17A2F881005A6E84 /* timers.plist in Resources */ = {isa = PBXBuildFile; fileRef = 863C193917A2F881005A6E84 /* timers.plist */; };
-		864722C917A850B7005E9160 /* NumericCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 864722C817A850B7005E9160 /* NumericCell.m */; };
 		8647231A17AAB7EE005E9160 /* SettingsView.m in Sources */ = {isa = PBXBuildFile; fileRef = 8647231917AAB7EE005E9160 /* SettingsView.m */; };
 		86BB985917B0440D001FEF29 /* greenBG.png in Resources */ = {isa = PBXBuildFile; fileRef = 86BB985817B0440D001FEF29 /* greenBG.png */; };
 		86EF995617AC1081005B5BB3 /* LogViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 86EF995517AC1081005B5BB3 /* LogViewController.m */; };
 		DFE666841AF95B6D001377DD /* InterfaceController.m in Sources */ = {isa = PBXBuildFile; fileRef = DFE666831AF95B6D001377DD /* InterfaceController.m */; };
 		DFE666871AF95B6D001377DD /* NotificationController.m in Sources */ = {isa = PBXBuildFile; fileRef = DFE666861AF95B6D001377DD /* NotificationController.m */; };
 		DFE6668A1AF95B6D001377DD /* GlanceController.m in Sources */ = {isa = PBXBuildFile; fileRef = DFE666891AF95B6D001377DD /* GlanceController.m */; };
-		DFE6668C1AF95B6D001377DD /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DFE6668B1AF95B6D001377DD /* Images.xcassets */; };
-		DFE666901AF95B6E001377DD /* Mammioux WatchKit App.app in Resources */ = {isa = PBXBuildFile; fileRef = DFE6668F1AF95B6E001377DD /* Mammioux WatchKit App.app */; };
+		DFE6668C1AF95B6D001377DD /* WatchExtImages.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DFE6668B1AF95B6D001377DD /* WatchExtImages.xcassets */; };
 		DFE666981AF95B6E001377DD /* Interface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DFE666961AF95B6E001377DD /* Interface.storyboard */; };
-		DFE6669A1AF95B6E001377DD /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DFE666991AF95B6E001377DD /* Images.xcassets */; };
-		DFE6669D1AF95B6E001377DD /* Mammioux WatchKit Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = DFE6667D1AF95B6D001377DD /* Mammioux WatchKit Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DFE6669A1AF95B6E001377DD /* WatchAppImages.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DFE666991AF95B6E001377DD /* WatchAppImages.xcassets */; };
 		DFE666A61AF97167001377DD /* RIght_Hand.png in Resources */ = {isa = PBXBuildFile; fileRef = 863C191017A2F849005A6E84 /* RIght_Hand.png */; };
 		DFE666A71AF9716B001377DD /* RIght_Hand.png in Resources */ = {isa = PBXBuildFile; fileRef = 863C191017A2F849005A6E84 /* RIght_Hand.png */; };
 		DFE666A81AF97187001377DD /* Left_Hand.png in Resources */ = {isa = PBXBuildFile; fileRef = 863C190F17A2F849005A6E84 /* Left_Hand.png */; };
@@ -54,30 +55,41 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		DFE666911AF95B6E001377DD /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 863C18A417A2F725005A6E84 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = DFE6668E1AF95B6E001377DD;
-			remoteInfo = "Mammioux WatchKit App";
-		};
-		DFE6669B1AF95B6E001377DD /* PBXContainerItemProxy */ = {
+		0BDB67DE24D715C90048C8D8 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 863C18A417A2F725005A6E84 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = DFE6667C1AF95B6D001377DD;
 			remoteInfo = "Mammioux WatchKit Extension";
 		};
+		0BDB67E124D715C90048C8D8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 863C18A417A2F725005A6E84 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DFE6668E1AF95B6E001377DD;
+			remoteInfo = "Mammioux WatchKit App";
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		DFE666A41AF95B6E001377DD /* Embed App Extensions */ = {
+		0BDB67E424D715C90048C8D8 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				0BDB67E324D715C90048C8D8 /* Mammioux WatchKit App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0BDB67E524D715C90048C8D8 /* Embed App Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				DFE6669D1AF95B6E001377DD /* Mammioux WatchKit Extension.appex in Embed App Extensions */,
+				0BDB67E024D715C90048C8D8 /* Mammioux WatchKit Extension.appex in Embed App Extensions */,
 			);
 			name = "Embed App Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -85,7 +97,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		014BF06117B2A23100D1DBB0 /* Mammioux6.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Mammioux6.entitlements; sourceTree = "<group>"; };
+		0BD9D79724DB632500BDC6DB /* NumericCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NumericCell.h; sourceTree = "<group>"; };
+		0BD9D79824DB632500BDC6DB /* NumericCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NumericCell.m; sourceTree = "<group>"; };
+		0BDB67E624DA03B90048C8D8 /* Image.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Image.xcassets; sourceTree = "<group>"; };
 		863C18AC17A2F725005A6E84 /* Mammioux.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mammioux.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		863C18AF17A2F725005A6E84 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		863C18B117A2F725005A6E84 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -101,7 +115,6 @@
 		863C18C517A2F725005A6E84 /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
 		863C18C817A2F725005A6E84 /* en */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = en; path = en.lproj/MainStoryboard.storyboard; sourceTree = "<group>"; };
 		863C18D317A2F726005A6E84 /* SenTestingKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SenTestingKit.framework; path = Library/Frameworks/SenTestingKit.framework; sourceTree = DEVELOPER_DIR; };
-		863C18DB17A2F726005A6E84 /* Mammioux6Tests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Mammioux6Tests-Info.plist"; sourceTree = "<group>"; };
 		863C18DD17A2F726005A6E84 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		863C18DF17A2F726005A6E84 /* Mammioux6Tests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Mammioux6Tests.h; sourceTree = "<group>"; };
 		863C18E017A2F726005A6E84 /* Mammioux6Tests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Mammioux6Tests.m; sourceTree = "<group>"; };
@@ -126,8 +139,6 @@
 		863C193917A2F881005A6E84 /* timers.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = timers.plist; sourceTree = "<group>"; };
 		863C19D617A31C78005A6E84 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
 		863C19D717A31C79005A6E84 /* icon2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon2.png; sourceTree = "<group>"; };
-		864722C717A850B7005E9160 /* NumericCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = NumericCell.h; path = Mammioux6/Resources/NumericCell.h; sourceTree = SOURCE_ROOT; };
-		864722C817A850B7005E9160 /* NumericCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = NumericCell.m; path = Mammioux6/Resources/NumericCell.m; sourceTree = SOURCE_ROOT; };
 		8647231817AAB7EE005E9160 /* SettingsView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SettingsView.h; sourceTree = "<group>"; };
 		8647231917AAB7EE005E9160 /* SettingsView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SettingsView.m; sourceTree = "<group>"; };
 		86BB985817B0440D001FEF29 /* greenBG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = greenBG.png; sourceTree = "<group>"; };
@@ -142,11 +153,11 @@
 		DFE666861AF95B6D001377DD /* NotificationController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NotificationController.m; sourceTree = "<group>"; };
 		DFE666881AF95B6D001377DD /* GlanceController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GlanceController.h; sourceTree = "<group>"; };
 		DFE666891AF95B6D001377DD /* GlanceController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GlanceController.m; sourceTree = "<group>"; };
-		DFE6668B1AF95B6D001377DD /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		DFE6668B1AF95B6D001377DD /* WatchExtImages.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = WatchExtImages.xcassets; sourceTree = "<group>"; };
 		DFE6668F1AF95B6E001377DD /* Mammioux WatchKit App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Mammioux WatchKit App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		DFE666951AF95B6E001377DD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		DFE666971AF95B6E001377DD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Interface.storyboard; sourceTree = "<group>"; };
-		DFE666991AF95B6E001377DD /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		DFE666991AF95B6E001377DD /* WatchAppImages.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = WatchAppImages.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -206,7 +217,6 @@
 		863C18B517A2F725005A6E84 /* Mammioux6 */ = {
 			isa = PBXGroup;
 			children = (
-				014BF06117B2A23100D1DBB0 /* Mammioux6.entitlements */,
 				8647231417AAB736005E9160 /* Views */,
 				863C190617A2F7C5005A6E84 /* Resources */,
 				863C18EA17A2F771005A6E84 /* Controllers */,
@@ -247,7 +257,6 @@
 		863C18DA17A2F726005A6E84 /* Supporting Files */ = {
 			isa = PBXGroup;
 			children = (
-				863C18DB17A2F726005A6E84 /* Mammioux6Tests-Info.plist */,
 				863C18DC17A2F726005A6E84 /* InfoPlist.strings */,
 			);
 			name = "Supporting Files";
@@ -275,8 +284,8 @@
 		863C190617A2F7C5005A6E84 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				864722C517A84FFF005E9160 /* tableViewCells */,
 				863C190D17A2F82A005A6E84 /* Images */,
+				0BDB67E624DA03B90048C8D8 /* Image.xcassets */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -298,19 +307,11 @@
 			path = Images;
 			sourceTree = "<group>";
 		};
-		864722C517A84FFF005E9160 /* tableViewCells */ = {
-			isa = PBXGroup;
-			children = (
-				864722C717A850B7005E9160 /* NumericCell.h */,
-				864722C817A850B7005E9160 /* NumericCell.m */,
-			);
-			name = tableViewCells;
-			path = TableViewCells;
-			sourceTree = "<group>";
-		};
 		8647231417AAB736005E9160 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				0BD9D79724DB632500BDC6DB /* NumericCell.h */,
+				0BD9D79824DB632500BDC6DB /* NumericCell.m */,
 				8647231817AAB7EE005E9160 /* SettingsView.h */,
 				8647231917AAB7EE005E9160 /* SettingsView.m */,
 			);
@@ -326,7 +327,7 @@
 				DFE666861AF95B6D001377DD /* NotificationController.m */,
 				DFE666881AF95B6D001377DD /* GlanceController.h */,
 				DFE666891AF95B6D001377DD /* GlanceController.m */,
-				DFE6668B1AF95B6D001377DD /* Images.xcassets */,
+				DFE6668B1AF95B6D001377DD /* WatchExtImages.xcassets */,
 				DFE6667F1AF95B6D001377DD /* Supporting Files */,
 			);
 			path = "Mammioux WatchKit Extension";
@@ -345,7 +346,7 @@
 			isa = PBXGroup;
 			children = (
 				DFE666961AF95B6E001377DD /* Interface.storyboard */,
-				DFE666991AF95B6E001377DD /* Images.xcassets */,
+				DFE666991AF95B6E001377DD /* WatchAppImages.xcassets */,
 				DFE666941AF95B6E001377DD /* Supporting Files */,
 			);
 			path = "Mammioux WatchKit App";
@@ -370,12 +371,12 @@
 				863C18A917A2F725005A6E84 /* Frameworks */,
 				863C18AA17A2F725005A6E84 /* Resources */,
 				0196FB31183D4C30007C0D00 /* ShellScript */,
-				DFE666A41AF95B6E001377DD /* Embed App Extensions */,
+				0BDB67E424D715C90048C8D8 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				DFE6669C1AF95B6E001377DD /* PBXTargetDependency */,
+				0BDB67E224D715C90048C8D8 /* PBXTargetDependency */,
 			);
 			name = Mammioux;
 			productName = Mammioux6;
@@ -393,27 +394,28 @@
 			buildRules = (
 			);
 			dependencies = (
-				DFE666921AF95B6E001377DD /* PBXTargetDependency */,
 			);
 			name = "Mammioux WatchKit Extension";
 			productName = "Mammioux WatchKit Extension";
 			productReference = DFE6667D1AF95B6D001377DD /* Mammioux WatchKit Extension.appex */;
-			productType = "com.apple.product-type.watchkit-extension";
+			productType = "com.apple.product-type.watchkit2-extension";
 		};
 		DFE6668E1AF95B6E001377DD /* Mammioux WatchKit App */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = DFE666A21AF95B6E001377DD /* Build configuration list for PBXNativeTarget "Mammioux WatchKit App" */;
 			buildPhases = (
 				DFE6668D1AF95B6E001377DD /* Resources */,
+				0BDB67E524D715C90048C8D8 /* Embed App Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				0BDB67DF24D715C90048C8D8 /* PBXTargetDependency */,
 			);
 			name = "Mammioux WatchKit App";
 			productName = "Mammioux WatchKit App";
 			productReference = DFE6668F1AF95B6E001377DD /* Mammioux WatchKit App.app */;
-			productType = "com.apple.product-type.application.watchapp";
+			productType = "com.apple.product-type.application.watchapp2";
 		};
 /* End PBXNativeTarget section */
 
@@ -423,25 +425,28 @@
 			attributes = {
 				CLASSPREFIX = MX;
 				LastTestingUpgradeCheck = 0630;
-				LastUpgradeCheck = 0460;
+				LastUpgradeCheck = 1200;
 				ORGANIZATIONNAME = mammioux;
 				TargetAttributes = {
 					863C18AB17A2F725005A6E84 = {
 						DevelopmentTeam = 26PEVNP488;
+						ProvisioningStyle = Manual;
 					};
 					DFE6667C1AF95B6D001377DD = {
 						CreatedOnToolsVersion = 6.3.1;
 						DevelopmentTeam = 26PEVNP488;
+						ProvisioningStyle = Manual;
 					};
 					DFE6668E1AF95B6E001377DD = {
 						CreatedOnToolsVersion = 6.3.1;
 						DevelopmentTeam = 26PEVNP488;
+						ProvisioningStyle = Manual;
 					};
 				};
 			};
 			buildConfigurationList = 863C18A717A2F725005A6E84 /* Build configuration list for PBXProject "Mammioux" */;
 			compatibilityVersion = "Xcode 3.2";
-			developmentRegion = English;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
@@ -465,12 +470,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				863C18BA17A2F725005A6E84 /* InfoPlist.strings in Resources */,
-				0BE01D281AF9CB08004A078C /* Images.xcassets in Resources */,
+				0BE01D281AF9CB08004A078C /* WatchAppImages.xcassets in Resources */,
 				863C18C217A2F725005A6E84 /* Default.png in Resources */,
 				863C18C417A2F725005A6E84 /* Default@2x.png in Resources */,
 				863C18C617A2F725005A6E84 /* Default-568h@2x.png in Resources */,
 				863C18C917A2F725005A6E84 /* MainStoryboard.storyboard in Resources */,
 				863C191C17A2F849005A6E84 /* BlackBG.png in Resources */,
+				0BDB67E724DA03B90048C8D8 /* Image.xcassets in Resources */,
 				863C191E17A2F849005A6E84 /* Left_Hand.png in Resources */,
 				863C192017A2F849005A6E84 /* RIght_Hand.png in Resources */,
 				863C192817A2F849005A6E84 /* process.png in Resources */,
@@ -487,12 +493,11 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DFE6668C1AF95B6D001377DD /* Images.xcassets in Resources */,
+				DFE6668C1AF95B6D001377DD /* WatchExtImages.xcassets in Resources */,
 				DFE666A81AF97187001377DD /* Left_Hand.png in Resources */,
 				0BE01D251AF9C82B004A078C /* Icon.png in Resources */,
-				0BE01D271AF9CB04004A078C /* Images.xcassets in Resources */,
+				0BE01D271AF9CB04004A078C /* WatchAppImages.xcassets in Resources */,
 				DFE666A71AF9716B001377DD /* RIght_Hand.png in Resources */,
-				DFE666901AF95B6E001377DD /* Mammioux WatchKit App.app in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -504,7 +509,7 @@
 				DFE666A91AF97188001377DD /* Left_Hand.png in Resources */,
 				0BE01D261AF9C82B004A078C /* Icon.png in Resources */,
 				DFE666A61AF97167001377DD /* RIght_Hand.png in Resources */,
-				DFE6669A1AF95B6E001377DD /* Images.xcassets in Resources */,
+				DFE6669A1AF95B6E001377DD /* WatchAppImages.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -539,9 +544,9 @@
 				863C18FE17A2F7AC005A6E84 /* TimerController.m in Sources */,
 				863C190017A2F7AC005A6E84 /* mammiouxLog.m in Sources */,
 				863C190217A2F7AC005A6E84 /* InfoViewController.m in Sources */,
-				864722C917A850B7005E9160 /* NumericCell.m in Sources */,
 				8647231A17AAB7EE005E9160 /* SettingsView.m in Sources */,
 				86EF995617AC1081005B5BB3 /* LogViewController.m in Sources */,
+				0BD9D79924DB632600BDC6DB /* NumericCell.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -558,15 +563,15 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		DFE666921AF95B6E001377DD /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = DFE6668E1AF95B6E001377DD /* Mammioux WatchKit App */;
-			targetProxy = DFE666911AF95B6E001377DD /* PBXContainerItemProxy */;
-		};
-		DFE6669C1AF95B6E001377DD /* PBXTargetDependency */ = {
+		0BDB67DF24D715C90048C8D8 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = DFE6667C1AF95B6D001377DD /* Mammioux WatchKit Extension */;
-			targetProxy = DFE6669B1AF95B6E001377DD /* PBXContainerItemProxy */;
+			targetProxy = 0BDB67DE24D715C90048C8D8 /* PBXContainerItemProxy */;
+		};
+		0BDB67E224D715C90048C8D8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DFE6668E1AF95B6E001377DD /* Mammioux WatchKit App */;
+			targetProxy = 0BDB67E124D715C90048C8D8 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -610,28 +615,48 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
 				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
 				CLANG_WARN_EMPTY_BODY = YES;
 				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
 				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"DEBUG=1",
 					"$(inherited)",
 				);
 				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 			};
@@ -641,22 +666,41 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
 				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
 				CLANG_WARN_EMPTY_BODY = YES;
 				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
 				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer: Teresa Van Dusen (93ETCX57T7)";
 				COPY_PHASE_STRIP = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
 				PROVISIONING_PROFILE = "";
 				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "0A310A17-2584-4011-B2B4-4CCB410C7D40";
@@ -668,13 +712,19 @@
 		863C18E517A2F726005A6E84 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 1.01;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development: Teresa Van Dusen (93ETCX57T7)";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2.1;
+				DEVELOPMENT_TEAM = 26PEVNP488;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Mammioux6/Mammioux-Prefix.pch";
 				INFOPLIST_FILE = "Mammioux6/Mammioux-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MARKETING_VERSION = 2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mammioux.mammioux;
 				PRODUCT_NAME = Mammioux;
+				PROVISIONING_PROFILE_SPECIFIER = MammiouxDev;
 				TARGETED_DEVICE_FAMILY = 1;
 				VERSIONING_SYSTEM = "apple-generic";
 				WRAPPER_EXTENSION = app;
@@ -684,16 +734,22 @@
 		863C18E617A2F726005A6E84 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 1.01;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Distribution: Teresa Van Dusen (26PEVNP488)";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2.1;
+				DEVELOPMENT_TEAM = 26PEVNP488;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Mammioux6/Mammioux-Prefix.pch";
 				INFOPLIST_FILE = "Mammioux6/Mammioux-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MARKETING_VERSION = 2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mammioux.mammioux;
 				PRODUCT_NAME = Mammioux;
 				PROVISIONING_PROFILE = "";
 				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "";
+				PROVISIONING_PROFILE_SPECIFIER = MammiouxStoreDistribution;
 				TARGETED_DEVICE_FAMILY = 1;
 				VERSIONING_SYSTEM = "apple-generic";
 				WRAPPER_EXTENSION = app;
@@ -708,8 +764,12 @@
 				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Development: Teresa Van Dusen (93ETCX57T7)";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2.1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 26PEVNP488;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_PREPROCESSOR_DEFINITIONS = (
@@ -722,11 +782,17 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				INFOPLIST_FILE = "Mammioux WatchKit Extension/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 2.1;
 				MTL_ENABLE_DEBUG_INFO = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mammioux.mammioux.watchkitapp.watchkitextension;
 				PRODUCT_NAME = "${TARGET_NAME}";
+				PROVISIONING_PROFILE_SPECIFIER = MammiouxStoreDistribution;
+				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 2.0;
 			};
 			name = Debug;
 		};
@@ -738,10 +804,13 @@
 				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer: Teresa Van Dusen (93ETCX57T7)";
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Distribution: Teresa Van Dusen (26PEVNP488)";
+				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2.1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 26PEVNP488;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -751,25 +820,35 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				INFOPLIST_FILE = "Mammioux WatchKit Extension/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 2.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mammioux.mammioux.watchkitapp.watchkitextension;
 				PRODUCT_NAME = "${TARGET_NAME}";
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "";
+				PROVISIONING_PROFILE_SPECIFIER = MammiouxStoreDistribution;
+				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 2.0;
 			};
 			name = Release;
 		};
 		DFE666A01AF95B6E001377DD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = WatchAppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_WARN_BOOL_CONVERSION = YES;
 				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2.1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 26PEVNP488;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_PREPROCESSOR_DEFINITIONS = (
@@ -783,27 +862,33 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				IBSC_MODULE = Mammioux_WatchKit_Extension;
 				INFOPLIST_FILE = "Mammioux WatchKit App/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.2;
+				MARKETING_VERSION = 2.1;
 				MTL_ENABLE_DEBUG_INFO = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mammioux.mammioux.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = MammiouxStoreDistribution;
+				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = 4;
-				"TARGETED_DEVICE_FAMILY[sdk=iphonesimulator*]" = "1,4";
+				TARGETED_DEVICE_FAMILY = "1,4";
+				WATCHOS_DEPLOYMENT_TARGET = 2.0;
 			};
 			name = Debug;
 		};
 		DFE666A11AF95B6E001377DD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = WatchAppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_WARN_BOOL_CONVERSION = YES;
 				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2.1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 26PEVNP488;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -814,13 +899,16 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				IBSC_MODULE = Mammioux_WatchKit_Extension;
 				INFOPLIST_FILE = "Mammioux WatchKit App/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.2;
+				MARKETING_VERSION = 2.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mammioux.mammioux.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "";
+				PROVISIONING_PROFILE_SPECIFIER = MammiouxStoreDistribution;
+				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = 4;
-				"TARGETED_DEVICE_FAMILY[sdk=iphonesimulator*]" = "1,4";
+				TARGETED_DEVICE_FAMILY = "1,4";
+				WATCHOS_DEPLOYMENT_TARGET = 2.0;
 			};
 			name = Release;
 		};
