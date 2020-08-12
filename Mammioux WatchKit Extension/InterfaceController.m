@@ -22,7 +22,7 @@
     // Configure interface objects here.
     NSLog(@"Watch Interface controller");
     [self.timeLabel setText: [NSDate date].description];
-    [self.handPic setImage:[UIImage imageNamed:@"RIght_Hand.png" ]];
+    [self.handPic setImage:[UIImage imageNamed:@"iconRightSide.png" ]];
 }
 
 - (void)willActivate {
