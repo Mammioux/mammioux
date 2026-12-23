@@ -1,6 +1,6 @@
 //
 //  NursingLog.swift
-//  NewMammioux
+//  Mammioux
 //
 //  Created by Teresa Van Dusen on 8/28/20.
 //

@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  NewMammioux
+//  Mammioux
 //
 //  Created by Teresa Van Dusen on 8/11/20.
 //

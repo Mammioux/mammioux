@@ -1,6 +1,6 @@
 //
 //  Persistence.swift
-//  NewMammioux
+//  Mammioux
 //
 //  Created by Teresa Van Dusen on 8/28/20.
 //
@@ -47,7 +47,7 @@ struct PersistenceController {
     let container: NSPersistentContainer
 
     init(inMemory: Bool = false) {
-        container = NSPersistentContainer(name: "NewMammioux")
+        container = NSPersistentContainer(name: "Mammioux")
         if inMemory {
             container.persistentStoreDescriptions.first!.url = URL(fileURLWithPath: "/dev/null")
         }

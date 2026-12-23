@@ -1,13 +1,13 @@
 //
-//  NewMammiouxUITests.swift
-//  NewMammiouxUITests
+//  MammiouxUITests.swift
+//  MammiouxUITests
 //
 //  Created by Teresa Van Dusen on 8/11/20.
 //
 
 import XCTest
 
-final class NewMammiouxUITests: XCTestCase {
+final class MammiouxUITests: XCTestCase {
 
     private var app: XCUIApplication!
 

@@ -50,8 +50,8 @@ The on-screen timers also reset to zero when a new feeding starts after a break 
 
 ## Building and running
 
-1. Open `NewMammioux.xcodeproj` in Xcode.
-2. Select the **NewMammioux** scheme and an iPhone simulator or device.
+1. Open `Mammioux.xcodeproj` in Xcode.
+2. Select the **Mammioux** scheme and an iPhone simulator or device.
 3. Build and run (⌘R).
 
 To run the tests, press ⌘U.
@@ -59,9 +59,9 @@ To run the tests, press ⌘U.
 ## Project structure
 
 ```
-NewMammioux.xcodeproj         Xcode project
-NewMammioux/                  App target
-├── NewMammiouxApp.swift      App entry point; sets up Core Data and settings (in-memory store for UI tests)
+Mammioux.xcodeproj         Xcode project
+Mammioux/                  App target
+├── MammiouxApp.swift      App entry point; sets up Core Data and settings (in-memory store for UI tests)
 ├── ContentView.swift         Main screen: the three feeding buttons above the log
 ├── SourceButton.swift        Button for one feeding method, with its timer or bottle size
 ├── NursingSession.swift      FeedingMethod, NursingSession (live feeding state and event logging), TimerSoundPlayer
@@ -74,12 +74,12 @@ NewMammioux/                  App target
 ├── VolumeUnit.swift          Milliliters / fluid ounces conversion and formatting
 ├── InfoWebView.swift         WHO guidelines page (WebKit for SwiftUI WebView)
 ├── Persistence.swift         PersistenceController (Core Data stack and preview data)
-├── NewMammioux.xcdatamodeld  Core Data model
+├── Mammioux.xcdatamodeld  Core Data model
 ├── Images/                   Timer sound (MammiouxTimerSong.m4a)
 ├── Assets.xcassets           App icon, accent color
 └── PrivacyInfo.xcprivacy     Privacy manifest
-NewMammiouxTests/             Unit tests (Swift Testing)
-NewMammiouxUITests/           UI tests (XCTest / XCUIAutomation)
+MammiouxTests/             Unit tests (Swift Testing)
+MammiouxUITests/           UI tests (XCTest / XCUIAutomation)
 ```
 
 ### Architecture
@@ -101,12 +101,12 @@ NewMammiouxUITests/           UI tests (XCTest / XCUIAutomation)
 
 ## Testing
 
-- **Unit tests** (`NewMammiouxTests`, Swift Testing) cover stopwatch formatting and state, the feeding-grouping rules, CSV export, and `UserSettings` (defaults, saving, unit conversion, and reading settings from older app versions).
-- **UI tests** (`NewMammiouxUITests`) launch the app with `-ui-testing`. This flag clears `UserDefaults` and uses an in-memory store, so every run starts empty. They cover the empty state, editing settings, and logging and then clearing a feeding.
+- **Unit tests** (`MammiouxTests`, Swift Testing) cover stopwatch formatting and state, the feeding-grouping rules, CSV export, and `UserSettings` (defaults, saving, unit conversion, and reading settings from older app versions).
+- **UI tests** (`MammiouxUITests`) launch the app with `-ui-testing`. This flag clears `UserDefaults` and uses an in-memory store, so every run starts empty. They cover the empty state, editing settings, and logging and then clearing a feeding.
 
 ## Privacy
 
-All data stays on the device. The app makes one network request: loading the WHO guidelines page when you open it. The privacy manifest is in `NewMammioux/PrivacyInfo.xcprivacy`.
+All data stays on the device. The app makes one network request: loading the WHO guidelines page when you open it. The privacy manifest is in `Mammioux/PrivacyInfo.xcprivacy`.
 
 ## Disclaimer
 

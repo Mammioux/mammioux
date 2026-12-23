@@ -1,6 +1,6 @@
 //
 //  UserSettings.swift
-//  NewMammioux
+//  Mammioux
 //
 //  Created by Teresa Van Dusen on 8/18/20.
 //

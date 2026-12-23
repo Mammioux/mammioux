@@ -1,13 +1,13 @@
 //
-//  NewMammiouxTests.swift
-//  NewMammiouxTests
+//  MammiouxTests.swift
+//  MammiouxTests
 //
 //  Created by Teresa Van Dusen on 8/11/20.
 //
 
 import Foundation
 import Testing
-@testable import NewMammioux
+@testable import Mammioux
 
 struct StopWatchFormattingTests {
     @Test(arguments: [

@@ -1,6 +1,6 @@
 //
-//  NewMammiouxApp.swift
-//  NewMammioux
+//  MammiouxApp.swift
+//  Mammioux
 //
 //  Created by Teresa Van Dusen on 8/11/20.
 //
@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct NewMammiouxApp: App {
+struct MammiouxApp: App {
     let persistenceController: PersistenceController
 
     init() {

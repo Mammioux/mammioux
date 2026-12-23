@@ -1,6 +1,6 @@
 //
 //  StopWatch.swift
-//  NewMammioux
+//  Mammioux
 //
 //  Originally based on a ProgrammingWithSwift stopwatch sample (2020/05/24).
 //

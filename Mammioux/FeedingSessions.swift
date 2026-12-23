@@ -1,6 +1,6 @@
 //
 //  FeedingSessions.swift
-//  NewMammioux
+//  Mammioux
 //
 
 import CoreData

@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "0BBA41DB24E3A75B00216943"
-               BuildableName = "NewMammioux.app"
-               BlueprintName = "NewMammioux"
-               ReferencedContainer = "container:NewMammioux.xcodeproj">
+               BuildableName = "Mammioux.app"
+               BlueprintName = "Mammioux"
+               ReferencedContainer = "container:Mammioux.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "0BBA41EC24E3A75C00216943"
-               BuildableName = "NewMammiouxTests.xctest"
-               BlueprintName = "NewMammiouxTests"
-               ReferencedContainer = "container:NewMammioux.xcodeproj">
+               BuildableName = "MammiouxTests.xctest"
+               BlueprintName = "MammiouxTests"
+               ReferencedContainer = "container:Mammioux.xcodeproj">
             </BuildableReference>
          </TestableReference>
          <TestableReference
@@ -43,9 +43,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "0BBA41F724E3A75C00216943"
-               BuildableName = "NewMammiouxUITests.xctest"
-               BlueprintName = "NewMammiouxUITests"
-               ReferencedContainer = "container:NewMammioux.xcodeproj">
+               BuildableName = "MammiouxUITests.xctest"
+               BlueprintName = "MammiouxUITests"
+               ReferencedContainer = "container:Mammioux.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -65,9 +65,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "0BBA41DB24E3A75B00216943"
-            BuildableName = "NewMammioux.app"
-            BlueprintName = "NewMammioux"
-            ReferencedContainer = "container:NewMammioux.xcodeproj">
+            BuildableName = "Mammioux.app"
+            BlueprintName = "Mammioux"
+            ReferencedContainer = "container:Mammioux.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <EnvironmentVariables>
@@ -89,9 +89,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "0BBA41DB24E3A75B00216943"
-            BuildableName = "NewMammioux.app"
-            BlueprintName = "NewMammioux"
-            ReferencedContainer = "container:NewMammioux.xcodeproj">
+            BuildableName = "Mammioux.app"
+            BlueprintName = "Mammioux"
+            ReferencedContainer = "container:Mammioux.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
