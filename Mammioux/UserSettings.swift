@@ -25,6 +25,8 @@ final class UserSettings {
         static let rightSideMinutes = "rightSideMinutes"
         static let bottleSize = "bottleSize"
         static let bottleUnit = "bottleUnit"
+        static let voiceCommandsEnabled = "voiceCommandsEnabled"
+        static let announcesSide = "announcesSide"
         // Keys written by earlier versions of the app (string values).
         static let legacyLeftLimit = "lsTimeLimit"
         static let legacyRightLimit = "rsTimeLimit"
@@ -66,10 +68,22 @@ final class UserSettings {
         bottleUnit.toMilliliters(bottleSize)
     }
 
+    /// Listen for spoken commands such as "change side" while the app is open.
+    var voiceCommandsEnabled: Bool {
+        didSet { defaults.set(voiceCommandsEnabled, forKey: Key.voiceCommandsEnabled) }
+    }
+
+    /// Say which side to start on when the app is opened.
+    var announcesSide: Bool {
+        didSet { defaults.set(announcesSide, forKey: Key.announcesSide) }
+    }
+
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
 
         babyName = defaults.string(forKey: Key.babyName) ?? ""
+        voiceCommandsEnabled = defaults.object(forKey: Key.voiceCommandsEnabled) as? Bool ?? true
+        announcesSide = defaults.object(forKey: Key.announcesSide) as? Bool ?? true
 
         let unit = defaults.string(forKey: Key.bottleUnit).flatMap(VolumeUnit.init(rawValue:)) ?? .localeDefault
         bottleUnit = unit

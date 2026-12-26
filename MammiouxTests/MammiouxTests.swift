@@ -228,4 +228,114 @@ struct UserSettingsTests {
         #expect(settings.rightSideMinutes == 10)
         #expect(settings.bottleSize == settings.bottleUnit.recommendedBottleSize)
     }
+
+    @Test func voiceFeaturesDefaultOnAndPersist() {
+        let defaults = makeDefaults()
+        let settings = UserSettings(defaults: defaults)
+        #expect(settings.voiceCommandsEnabled)
+        #expect(settings.announcesSide)
+
+        settings.voiceCommandsEnabled = false
+        settings.announcesSide = false
+        let reloaded = UserSettings(defaults: defaults)
+        #expect(!reloaded.voiceCommandsEnabled)
+        #expect(!reloaded.announcesSide)
+    }
+}
+
+// MARK: - Voice
+
+struct VoiceCommandParsingTests {
+    @Test(arguments: [
+        ("Change side", [VoiceCommand.changeSide]),
+        ("change sides please", [.changeSide]),
+        ("Switch.", [.changeSide]),
+        ("other side", [.changeSide]),
+        ("Stop", [.stop]),
+        ("Quiet", [.quiet]),
+        ("quite", [.quiet]),
+        ("Play", [.play]),
+        ("Bottle!", [.bottle]),
+        ("change side and then stop", [.changeSide, .stop]),
+        ("Start", [.start(nil)]),
+        ("start left", [.start(.leftBreast)]),
+        ("Start the right side", [.start(.rightBreast)]),
+        ("right side", [.start(.rightBreast)]),
+        ("start bottle", [.bottle]),
+        ("the baby is sleeping", []),
+        ("", []),
+    ])
+    func parsesCommands(transcript: String, expected: [VoiceCommand]) {
+        #expect(VoiceCommand.commands(in: transcript) == expected)
+    }
+}
+
+struct BottleAmountReplyTests {
+    @Test(arguments: [
+        ("60", BottleAmountReply.amount(60, unit: nil)),
+        ("60 ml", .amount(60, unit: .milliliters)),
+        ("About 2.5 ounces", .amount(2.5, unit: .fluidOunces)),
+        ("sixty milliliters", .amount(60, unit: .milliliters)),
+        ("twenty five", .amount(25, unit: nil)),
+        ("one hundred twenty ml", .amount(120, unit: .milliliters)),
+        ("two ounces", .amount(2, unit: .fluidOunces)),
+        ("All of it", .all),
+        ("the whole bottle", .all),
+        ("Cancel", .cancel),
+        ("keep feeding", .cancel),
+    ])
+    func parsesReplies(transcript: String, expected: BottleAmountReply) {
+        #expect(BottleAmountReply.parse(transcript) == expected)
+    }
+
+    @Test func ignoresTheQuestionItself() {
+        #expect(BottleAmountReply.parse("How much did your baby drink?") == nil)
+        #expect(BottleAmountReply.parse("How much did Emma drink?") == nil)
+    }
+}
+
+struct NextSideTests {
+    @Test func alternatesFromLastSide() {
+        #expect(FeedingMethod.nextSide(after: .leftBreast) == .rightBreast)
+        #expect(FeedingMethod.nextSide(after: .rightBreast) == .leftBreast)
+        #expect(FeedingMethod.nextSide(after: nil) == .leftBreast)
+    }
+}
+
+@MainActor
+struct NursingSessionVoiceTests {
+    private let context = PersistenceController(inMemory: true).container.viewContext
+
+    @Test func suggestsOppositeOfLastBreastIgnoringBottles() {
+        let session = NursingSession()
+        #expect(NursingSession.suggestedSide(in: context) == .leftBreast)
+
+        let t0 = Date(timeIntervalSinceReferenceDate: 800_000_000)
+        session.start(.leftBreast, bottleSizeML: 60, in: context, at: t0)
+        session.start(.rightBreast, bottleSizeML: 60, in: context, at: t0.addingTimeInterval(600))
+        session.start(.bottle, bottleSizeML: 60, in: context, at: t0.addingTimeInterval(1200))
+        session.stop(.bottle, amountML: 60, in: context, at: t0.addingTimeInterval(1500))
+
+        #expect(NursingSession.suggestedSide(in: context) == .leftBreast)
+    }
+
+    @Test func quietLastsUntilTheFeedingStops() {
+        let session = NursingSession()
+        session.muteMusic()
+        #expect(!session.isMusicMuted) // Nothing to silence without a running timer.
+
+        session.start(.leftBreast, bottleSizeML: 60, in: context)
+        session.muteMusic()
+        #expect(session.isMusicMuted)
+
+        session.start(.rightBreast, bottleSizeML: 60, in: context)
+        #expect(session.isMusicMuted) // Changing side keeps the song silenced.
+
+        session.playMusic()
+        #expect(!session.isMusicMuted)
+
+        session.muteMusic()
+        session.stop(.rightBreast, in: context)
+        #expect(!session.isMusicMuted)
+    }
 }

@@ -23,6 +23,20 @@ nonisolated enum FeedingMethod: Int16, CaseIterable, Sendable {
         case .bottle:      return String(localized: "Bottle")
         }
     }
+
+    /// The other breast, or `nil` for a bottle.
+    var oppositeSide: FeedingMethod? {
+        switch self {
+        case .leftBreast:  return .rightBreast
+        case .rightBreast: return .leftBreast
+        case .bottle:      return nil
+        }
+    }
+
+    /// The breast to start the next feeding on: the opposite of the last breast used (left if none).
+    static func nextSide(after lastSide: FeedingMethod?) -> FeedingMethod {
+        lastSide?.oppositeSide ?? .leftBreast
+    }
 }
 
 private let logger = Logger(subsystem: "com.mammioux.mammioux", category: "NursingSession")
@@ -36,8 +50,42 @@ final class NursingSession {
     let stopWatchRS = StopWatch()
     let stopWatchB = StopWatch()
 
+    /// True when the timer song was silenced during the current feeding ("Quiet").
+    private(set) var isMusicMuted = false
+
     /// Time of the most recent start or stop; used to reset timers when a new feeding begins.
     @ObservationIgnored private var lastActivity: Date?
+
+    /// The breast to start the next feeding on, based on the most recent breast logged.
+    static func suggestedSide(in context: NSManagedObjectContext) -> FeedingMethod {
+        let request = NSFetchRequest<NursingEvent>(entityName: "NursingEvent")
+        request.predicate = NSPredicate(
+            format: "type == %d AND source != %d",
+            EventType.startFeeding.rawValue, FeedingMethod.bottle.rawValue
+        )
+        request.sortDescriptors = [NSSortDescriptor(key: "timestamp", ascending: false)]
+        request.fetchLimit = 1
+        do {
+            return FeedingMethod.nextSide(after: try context.fetch(request).first?.sourceType)
+        } catch {
+            logger.error("Failed to fetch the last feeding side: \(error.localizedDescription)")
+            return FeedingMethod.nextSide(after: nil)
+        }
+    }
+
+    /// Silences the timer song while the timer keeps running.
+    func muteMusic() {
+        guard activeMethod != nil else { return }
+        isMusicMuted = true
+        TimerSoundPlayer.shared.pause()
+    }
+
+    /// Resumes the timer song if a timer is running.
+    func playMusic() {
+        guard activeMethod != nil else { return }
+        isMusicMuted = false
+        TimerSoundPlayer.shared.play()
+    }
 
     func stopWatch(for method: FeedingMethod) -> StopWatch {
         switch method {
@@ -66,7 +114,8 @@ final class NursingSession {
         stopWatch(for: method).start()
         activeMethod = method
         lastActivity = now
-        TimerSoundPlayer.shared.play()
+        // Stay quiet when switching sides if the song was silenced during this feeding.
+        if !isMusicMuted { TimerSoundPlayer.shared.play() }
         save(context)
     }
 
@@ -77,6 +126,7 @@ final class NursingSession {
         finish(method, amountML: amountML, in: context, at: now)
         activeMethod = nil
         lastActivity = now
+        isMusicMuted = false
         TimerSoundPlayer.shared.pause()
         save(context)
     }

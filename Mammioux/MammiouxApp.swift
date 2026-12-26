@@ -16,6 +16,9 @@ struct MammiouxApp: App {
         let isUITesting = CommandLine.arguments.contains("-ui-testing")
         if isUITesting, let bundleID = Bundle.main.bundleIdentifier {
             UserDefaults.standard.removePersistentDomain(forName: bundleID)
+            // Avoid the microphone permission prompt and spoken announcements during UI tests.
+            UserSettings.shared.voiceCommandsEnabled = false
+            UserSettings.shared.announcesSide = false
         }
         persistenceController = isUITesting ? PersistenceController(inMemory: true) : .shared
     }
