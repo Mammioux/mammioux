@@ -55,6 +55,15 @@ struct UserSettingsView: View {
             }
 
             Section {
+                Toggle("Voice commands", isOn: $settings.voiceCommandsEnabled)
+                Toggle("Announce starting side", isOn: $settings.announcesSide)
+            } header: {
+                Text("Voice")
+            } footer: {
+                Text("While the app is open, say \"Start\" (or \"Start left\", \"Start right\"), \"Change side\", \"Stop\", \"Quiet\" to silence the song, \"Play\" to resume it, or \"Bottle\" to start a bottle feed. When you stop a bottle by voice, say how much your baby drank, such as \"60\" or \"2 ounces\", or \"All of it\".")
+            }
+
+            Section {
                 Button("Restore Recommended Settings") {
                     settings.restoreRecommendedDefaults()
                 }

@@ -20,8 +20,10 @@
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Mammioux listens for voice commands such as "Start", "Change side", "Stop", "Quiet", "Play", and "Bottle" so you can control the timer hands-free. Audio is processed on your device. You can turn voice commands off in Settings.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>The app listens for specific verbal commands, such as "Start", "Stop", and "Pause". For a complete list of commands, see http://mammioux.info</string>
+	<string>Mammioux recognizes voice commands such as "Start", "Change side", "Stop", "Quiet", "Play", and "Bottle" on your device so you can control the timer hands-free.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
